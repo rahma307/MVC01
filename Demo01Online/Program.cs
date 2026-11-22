@@ -17,7 +17,7 @@ namespace Demo01Online
 
             //builder.Services.AddRazorPages();
 
-           
+
 
             var app = builder.Build();
 
@@ -42,7 +42,7 @@ namespace Demo01Online
 
             // Configure the HTTP request pipeline.
 
-           // app.UseMiddleware<RequestTimingMiddleware>();
+            // app.UseMiddleware<RequestTimingMiddleware>();
             if (!app.Environment.IsDevelopment())
             {
                 app.UseExceptionHandler("/Home/Error");
