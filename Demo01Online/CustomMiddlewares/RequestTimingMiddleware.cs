@@ -8,7 +8,7 @@ namespace Demo01Online.CustomMiddlewares
 
         public RequestTimingMiddleware(RequestDelegate next)
         {
-           _next = next;
+            _next = next;
         }
 
 
@@ -23,3 +23,4 @@ namespace Demo01Online.CustomMiddlewares
         }
     }
 }
+ 

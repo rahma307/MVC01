@@ -46,7 +46,7 @@ namespace Demo01Online.Controllers
         //[HttpGet("ProductCode/{id:int}")]
         public IActionResult GetProducts(int id)
         {
-            if(id==0)
+            if (id == 0)
             {
                 return BadRequest();
             }
@@ -85,7 +85,7 @@ namespace Demo01Online.Controllers
 
         public ContentResult Content()
         {
-            return Content("<h1>Hello from System<h1>","text/html");
+            return Content("<h1>Hello from System<h1>", "text/html");
         }
 
 
@@ -106,6 +106,6 @@ namespace Demo01Online.Controllers
 
 
 
-     
+
     }
 }
